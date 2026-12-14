@@ -36,13 +36,13 @@ pip install pymupdf
 ## 2. Configuração de Diretórios (Caminhos)
 
 Este código é livre e genérico.  
-Você deve indicar os diretórios de origem e destino editando o arquivo **main.py**.
+Você deve indicar os diretórios de origem e destino editando o arquivo **PDF2PNG**.
 
 ### ⚠️ IMPORTANTE
 
 Você precisa alterar os caminhos abaixo no código para que o script encontre seus arquivos.
 
-Localize o bloco de configuração no `main.py` e insira seus caminhos locais:
+Localize o bloco de configuração no `PDF2PNG` e insira seus caminhos locais:
 
 ```python
 # =================================================================
@@ -68,7 +68,7 @@ O prefixo **r** antes das aspas é necessário no Windows para que o interpretad
 
 ## Via Terminal (Prompt de Comando / CMD)
 
-1. Navegue até a pasta onde o arquivo `main.py` está localizado.
+1. Navegue até a pasta onde o arquivo `PDF2PNG` está localizado.
 2. Na barra de endereços do explorador de arquivos digite:
 
 ```
@@ -78,7 +78,7 @@ cmd
 3. No terminal execute:
 
 ```bash
-python main.py
+python PDF2PNG
 ```
 
 ---
@@ -86,9 +86,7 @@ python main.py
 ## Via Visual Studio Code (VS Code)
 
 1. Abra a pasta do projeto no VS Code (`File > Open Folder`).
-2. Selecione o arquivo `main.py`.
-3. Clique em **Run Python File (▷)** no canto superior direito  
-   ou pressione **F5**.
+2. Abra um terminal no VS Code e execute `python PDF2PNG`.
 
 ---
 
